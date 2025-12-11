@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Login Info!</h2>
+
+    <input id="user" placeholder="Username"> <br>
+    <input type="password" id="pass" placeholder="Password"> <br>
+    <button id="btn">Log in</button>
+    <p id="msg"></p>
+
+    <script>
+        const userInput = document.getElementById("user");
+        const pwdInput = document.getElementById("pass");
+        const btn = document.getElementById("btn");
+        const msg = document.getElementById("msg");
+
+        btn.addEventListener("click", () => {
+            const userId = userInput.value;
+            const pwdId = pwdInput.value;
+
+            if (userId === "johnery" && pwdId === "Johnery123") {
+                msg.innerText="Access Granted";
+                msg.style.color="green";
+            } else {
+                msg.innerText="Access Denied";
+                msg.style.color="red";
+            }
+        });
+
+    </script>
+
+</body>
+</html> 
